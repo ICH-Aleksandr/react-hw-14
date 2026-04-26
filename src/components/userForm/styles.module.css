@@ -1,0 +1,33 @@
+.title {
+  margin-bottom: 10px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.row label {
+  font-size: 15px;
+  width: 50px;
+}
+
+.row input {
+  font-size: 14px;
+  padding: 1px 3px;
+  border: 1px solid #888;
+  width: 100%;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin: 0;
+}
